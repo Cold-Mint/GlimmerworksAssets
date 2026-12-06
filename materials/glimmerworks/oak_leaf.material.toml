@@ -1,0 +1,9 @@
+[texture]
+target_pack_id = "glimmerworks"
+resource_id = "tiles/oak_leaf"
+resource_type = "texture"
+
+[pipeline]
+target_pack_id = "glimmerworks"
+resource_id = "alpha"
+resource_type = "pipeline"

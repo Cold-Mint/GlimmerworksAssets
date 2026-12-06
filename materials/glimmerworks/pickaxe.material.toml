@@ -1,0 +1,9 @@
+[texture]
+target_pack_id = "glimmerworks"
+resource_id = "pickaxe"
+resource_type = "solid_color_texture"
+
+[pipeline]
+target_pack_id = "@core"
+resource_id = "default"
+resource_type = "pipeline"
