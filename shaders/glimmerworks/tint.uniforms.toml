@@ -1,0 +1,10 @@
+# Uniform block name, must match the block name in the shader.
+# Uniform 块名，需与着色器内 block 名一致。
+name = "TintUniform"
+
+# Per-draw tint color exposed by DrawMaterial / DrawMaterialWorld.
+# 由 DrawMaterial / DrawMaterialWorld 逐次传入的染色颜色。
+[[members]]
+name = "u_tintColor"
+type = "vec4"
+source = "@runtime.tint_color"

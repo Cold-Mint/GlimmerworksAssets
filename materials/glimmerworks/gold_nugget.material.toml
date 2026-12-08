@@ -1,0 +1,14 @@
+[texture]
+target_pack_id = "glimmerworks"
+resource_id = "tiles/nugget"
+resource_type = "texture"
+
+[pipeline]
+target_pack_id = "glimmerworks"
+resource_id = "tint_multiply"
+resource_type = "pipeline"
+
+[tint]
+target_pack_id = "glimmerworks"
+resource_id = "gold"
+resource_type = "color"

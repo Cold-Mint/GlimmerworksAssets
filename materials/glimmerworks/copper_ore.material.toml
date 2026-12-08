@@ -1,0 +1,14 @@
+[texture]
+target_pack_id = "glimmerworks"
+resource_id = "tiles/ore"
+resource_type = "texture"
+
+[pipeline]
+target_pack_id = "glimmerworks"
+resource_id = "tint"
+resource_type = "pipeline"
+
+[tint]
+target_pack_id = "glimmerworks"
+resource_id = "copper"
+resource_type = "color"
