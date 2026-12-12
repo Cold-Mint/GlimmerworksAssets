@@ -1,0 +1,14 @@
+[texture]
+target_pack_id = "glimmerworks"
+resource_id = "materials/hammer"
+resource_type = "texture"
+
+[pipeline]
+target_pack_id = "glimmerworks"
+resource_id = "tint"
+resource_type = "pipeline"
+
+[tint]
+target_pack_id = "glimmerworks"
+resource_id = "stone"
+resource_type = "color"

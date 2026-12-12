@@ -1,7 +1,7 @@
 [texture]
 target_pack_id = "glimmerworks"
-resource_id = "tool_handle"
-resource_type = "solid_color_texture"
+resource_id = "materials/tool_handle"
+resource_type = "texture"
 
 [pipeline]
 target_pack_id = "@core"
