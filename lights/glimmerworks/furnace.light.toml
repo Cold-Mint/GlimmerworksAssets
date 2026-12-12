@@ -1,0 +1,11 @@
+# Reusable light emitted by a working furnace.
+# 可复用的熔炉光照。
+range = 10.0
+intensity = 0.85
+flicker = 0.06
+flicker_speed = 2.4
+
+[color]
+r = 255
+g = 120
+b = 40

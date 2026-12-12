@@ -12,3 +12,14 @@ resource_type = "pipeline"
 target_pack_id = "glimmerworks"
 resource_id = "gold"
 resource_type = "color"
+
+# Material-level demo: gold ore inherits this warm light.
+# 材质级示例：金矿默认继承这束暖光。
+[light]
+range = 6.0
+intensity = 0.7
+
+[light.color]
+r = 255
+g = 190
+b = 60
