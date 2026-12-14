@@ -1,0 +1,14 @@
+[texture]
+target_pack_id = "glimmerworks"
+resource_id = "tiles/food_in_the_bowl"
+resource_type = "texture"
+
+[pipeline]
+target_pack_id = "glimmerworks"
+resource_id = "tint_multiply"
+resource_type = "pipeline"
+
+[tint]
+target_pack_id = "glimmerworks"
+resource_id = "gel_bowl"
+resource_type = "color"
