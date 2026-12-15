@@ -1,0 +1,18 @@
+[texture]
+target_pack_id = "glimmerworks"
+resource_id = "projectiles/anger_curse"
+resource_type = "texture"
+
+[pipeline]
+target_pack_id = "@core"
+resource_id = "default"
+resource_type = "pipeline"
+
+[light]
+range = 8.0
+intensity = 0.9
+
+[light.color]
+r = 255
+g = 170
+b = 80

@@ -1,7 +1,7 @@
 [texture]
 target_pack_id = "glimmerworks"
-resource_id = "bomb_projectile"
-resource_type = "solid_color_texture"
+resource_id = "projectiles/ice"
+resource_type = "texture"
 
 [pipeline]
 target_pack_id = "@core"
@@ -9,10 +9,10 @@ resource_id = "default"
 resource_type = "pipeline"
 
 [light]
-range = 8.0
-intensity = 0.9
+range = 7.0
+intensity = 0.8
 
 [light.color]
-r = 255
-g = 170
-b = 80
+r = 150
+g = 220
+b = 255

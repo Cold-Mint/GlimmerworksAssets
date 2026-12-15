@@ -1,0 +1,9 @@
+[texture]
+target_pack_id = "glimmerworks"
+resource_id = "projectiles/ice"
+resource_type = "texture"
+
+[pipeline]
+target_pack_id = "glimmerworks"
+resource_id = "particle_tint"
+resource_type = "pipeline"
