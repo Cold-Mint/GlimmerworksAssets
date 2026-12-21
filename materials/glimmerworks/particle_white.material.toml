@@ -1,9 +1,0 @@
-[texture]
-target_pack_id = "glimmerworks"
-resource_id = "particle_white"
-resource_type = "solid_color_texture"
-
-[pipeline]
-target_pack_id = "glimmerworks"
-resource_id = "particle_tint"
-resource_type = "pipeline"
